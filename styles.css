@@ -187,7 +187,7 @@ a#downloadBtn{
     h1, .subhead{
         break-after: avoid;
     }
-    li, .entry, .contli, .left p{
+    li, .entry, .contli, .left p, .subhead + ul{
         break-inside: avoid;
     }
     p{
