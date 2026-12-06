@@ -11,7 +11,7 @@
 </head>
 <body>
   <div class="btncont2">
-    <button id="downloadBtn">Download PDF</button>
+    <a id="downloadBtn" href="Jervey_Benitez_CV.pdf" download="Jervey_Benitez_CV.pdf">Download PDF</a>
   </div>
   <div class="page">
     <div class="left">
@@ -68,9 +68,6 @@
         Languages: English, Filipino<br/><br/>
         Would prefer to work remotely but is open to relocation
       </p>
-      <!--<p>
-        Seeking a position as a Software Developer, Team Lead, or IT Manager to contribute technical expertise and leadership to an innovative organization.
-      </p>-->
 
 
     </div>
@@ -157,85 +154,60 @@
         </div>
         <h1>Work Experience</h1>
 
-        <p class="subhead">
-          <strong>Full Stack Engineer</strong><br>
-          <div class="substr">GECO Asia (GECO Philippines) — Iloilo City<br><em>April 2026 - Present</em></div>
-        </p>
-        <ul>
-          <li>AI-assisted full-stack software development.</li>
-          <li>Produce software prototypes and proof-of-concepts.</li>
-          <li>Produce technical documentation and reports.</li>
-          <li>On-prem Server Systems and DC Active Directory to Full Lift-and-shift Cloud Migration</li>
-        </ul>
-
-        <p class="subhead">
-          <strong>Software Development Team Lead / IT Manager / Network Manager</strong><br>
-          <div class="substr">1000 Miles Ltd. — Iligan City<br><em>Feb 2019 – Feb 2026</em></div>
-        </p>
-        <ul>
-          <li>Led development teams of 3–5 members, reporting directly to CEO.</li>
-          <li>Managed servers, websites, and subdomains.</li>
-          <li>Developed ERP-integrated solutions using Odoo API (v10–v18).</li>
-          <li>Built Python applications for manufacturing and product automation.</li>
-          <li>Configured VPNs, DC servers, VoIP systems for PH–China operations.</li>
-          <li>Integrated AI-driven automation tools.</li>
-        </ul>
-
-        <p class="subhead">
-          <strong>Full Stack Software Developer / IT Staff</strong><br>
-          <div class="substr">1000 Miles Ltd. — Iligan City<br><em>Mar 2017 – Feb 2019</em></div>
-        </p>
-        <ul>
-          <li>Full-stack development for production business systems.</li>
-          <li>Network setup, troubleshooting, and multi-office integration.</li>
-        </ul>
-
-        <p class="subhead">
-          <strong>Local Networking & Datacoms Technician (Internship)</strong><br>
-          <div class="substr">Bayan Telecommunications<br><em>Apr 2013 – Sep 2013</em></div>
-        </p>
-        <ul>
-          <li>Installed and maintained network and datacom systems.</li>
-          <li>Hands-on fieldwork and configuration experience.</li>
-        </ul>
-      </div>
-
-      <!--<div class="rcontainer">
-        <div class="dotcontainter">
-          <div class="timeline-point"></div>
+        <div class="entry">
+          <p class="subhead">
+            <strong>Full Stack Engineer</strong><br>
+            <div class="substr">GECO Asia (GECO Philippines) — Iloilo City<br><em>April 2026 - Present</em></div>
+          </p>
+          <ul>
+            <li>AI-assisted full-stack software development.</li>
+            <li>Produce software prototypes and proof-of-concepts.</li>
+            <li>Produce technical documentation and reports.</li>
+            <li>On-prem Server Systems and DC Active Directory to Full Lift-and-shift Cloud Migration</li>
+          </ul>
         </div>
-        <h1>Education</h1>
-        <p><strong>Mindanao State University – Iligan Institute of Technology (MSU-IIT)</strong><br>B.S. Computer Science – Software Engineering<br>2009 – 2015</p>
-      </div>-->
+
+        <div class="entry">
+          <p class="subhead">
+            <strong>Software Development Team Lead / IT Manager / Network Manager</strong><br>
+            <div class="substr">1000 Miles Ltd. — Iligan City<br><em>Feb 2019 – Feb 2026</em></div>
+          </p>
+          <ul>
+            <li>Led development teams of 3–5 members, reporting directly to CEO.</li>
+            <li>Managed servers, websites, and subdomains.</li>
+            <li>Developed ERP-integrated solutions using Odoo API (v10–v18).</li>
+            <li>Built Python applications for manufacturing and product automation.</li>
+            <li>Configured VPNs, DC servers, VoIP systems for PH–China operations.</li>
+            <li>Integrated AI-driven automation tools.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <p class="subhead">
+            <strong>Full Stack Software Developer / IT Staff</strong><br>
+            <div class="substr">1000 Miles Ltd. — Iligan City<br><em>Mar 2017 – Feb 2019</em></div>
+          </p>
+          <ul>
+            <li>Full-stack development for production business systems.</li>
+            <li>Network setup, troubleshooting, and multi-office integration.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <p class="subhead">
+            <strong>Local Networking & Datacoms Technician (Internship)</strong><br>
+            <div class="substr">Bayan Telecommunications<br><em>Apr 2013 – Sep 2013</em></div>
+          </p>
+          <ul>
+            <li>Installed and maintained network and datacom systems.</li>
+            <li>Hands-on fieldwork and configuration experience.</li>
+          </ul>
+        </div>
+      </div>
 
     </div>
   </div>
   <div class="btncont2"></div>
 
-  <script src="https://cdn.jsdelivr.net/npm/html2pdf.js@0.10.1/dist/html2pdf.bundle.min.js"></script>
-  <script>
-    document.getElementById("downloadBtn").addEventListener("click", () => {
-        const element = document.querySelector(".page");
-        const elementWidth  = element.offsetWidth;
-        const elementHeight = element.offsetHeight;
-        const pxToMm = 0.264583;
-        const pdfWidth  = elementWidth * pxToMm;
-        const pdfHeight = elementHeight * pxToMm;
-
-        const options = {
-            margin:       0,
-            filename:     'Jervey_Benitez_CV.pdf',
-            image:        { type: 'jpeg', quality: 1 },
-            html2canvas:  { scale: 3, useCORS: true },
-            jsPDF: {
-                unit: 'mm',
-                format: [pdfWidth, pdfHeight],
-                orientation: pdfWidth > pdfHeight ? 'landscape' : 'portrait'
-            }
-        };
-
-        html2pdf().set(options).from(element).save();
-    });
-  </script>
 </body>
 </html>
